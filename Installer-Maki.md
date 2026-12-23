@@ -1,4 +1,4 @@
-Il te faut un téléphone ou une tablette sous **Android 7 ou plus récent**. Sur iPhone et ordinateur, utilise [Maki sur le web](https://maki.tobias-ferrand.fr/app).
+Il te faut un téléphone ou une tablette sous **Android 7 ou plus récent**. Sur iPhone et ordinateur, ou si tu ne veux pas installer une bêta, utilise [la version web](#sans-rien-télécharger).
 
 ## Installer
 
@@ -8,6 +8,16 @@ Il te faut un téléphone ou une tablette sous **Android 7 ou plus récent**. Su
 4. Touche **Installer**, puis **Ouvrir**.
 
 Android affiche cet avertissement pour toute application qui ne vient pas du Play Store. Ne télécharge Maki que depuis ce dépôt ou depuis [le site](https://maki.tobias-ferrand.fr).
+
+## Sans rien télécharger
+
+Ouvre [Maki sur le web](https://maki.tobias-ferrand.fr/app) et ajoute-la à ton écran d'accueil :
+
+- **iPhone et iPad** : dans Safari, touche Partager, puis **Sur l'écran d'accueil**.
+- **Android et ordinateur, avec Chrome ou Edge** : onglet **Profil**, puis **Installer**.
+- **Mac, avec Safari** : menu **Fichier**, puis **Ajouter au Dock**.
+
+Elle montre ton étagère même sans réseau. Connecte-toi pour garder ta collection en sécurité : sans compte, elle reste seulement dans le navigateur.
 
 ## « Application non installée »
 
