@@ -1,4 +1,4 @@
-Le compte est facultatif. Il sert à retrouver la même collection sur ton téléphone, ta tablette et [le web](https://maki.tobias-ferrand.fr/app).
+Le compte est facultatif. Il sert à retrouver la même collection sur ton téléphone, ta tablette et [le web](https://makiapp.fr/app).
 
 ## Se connecter
 
@@ -23,4 +23,4 @@ Tout seul, quelques secondes après chaque changement et à l'ouverture de Maki.
 
 ## Mot de passe oublié
 
-Va sur [Maki sur le web](https://maki.tobias-ferrand.fr/app) et utilise ton code de secours.
+Va sur [Maki sur le web](https://makiapp.fr/app) et utilise ton code de secours.

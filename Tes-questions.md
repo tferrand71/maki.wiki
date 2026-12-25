@@ -5,7 +5,7 @@ Oui, et sans publicité.
 Non. Maki sert à ranger et à suivre les tomes que tu possèdes.
 
 **Est-ce qu'il y a une version iPhone ?**
-Pas encore. En attendant, [Maki sur le web](https://maki.tobias-ferrand.fr/app) marche sur iPhone.
+Pas encore. En attendant, [Maki sur le web](https://makiapp.fr/app) marche sur iPhone.
 
 **Pourquoi les couvertures sont-elles dessinées ?**
 Les vraies couvertures appartiennent aux éditeurs. Tu peux mettre tes propres photos à la place.

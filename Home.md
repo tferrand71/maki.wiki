@@ -1,6 +1,6 @@
 <p align="center"><img src="https://raw.githubusercontent.com/tferrand71/maki/main/images/wiki.webp" width="100%" alt="Le guide de Maki, de l'installation à la synchronisation"></p>
 
-<p align="center"><b><a href="https://github.com/tferrand71/maki/releases/latest">Télécharger Maki</a></b> &nbsp;·&nbsp; <a href="https://maki.tobias-ferrand.fr/app">Ouvrir sur le web</a> &nbsp;·&nbsp; <a href="https://maki.tobias-ferrand.fr">Le site</a></p>
+<p align="center"><b><a href="https://github.com/tferrand71/maki/releases/latest">Télécharger Maki</a></b> &nbsp;·&nbsp; <a href="https://makiapp.fr/app">Ouvrir sur le web</a> &nbsp;·&nbsp; <a href="https://makiapp.fr">Le site</a></p>
 
 ## Pour commencer
 

@@ -1,4 +1,4 @@
-Il te faut un téléphone ou une tablette sous **Android 7 ou plus récent**. Sur iPhone et ordinateur, ou si tu ne veux pas installer une bêta, utilise [la version web](#sans-rien-télécharger).
+Il te faut un téléphone ou une tablette sous **Android 7 ou plus récent**. Sur iPhone et ordinateur, ou si tu ne veux pas installer l'application, utilise [la version web](#sans-rien-télécharger).
 
 ## Installer
 
@@ -7,11 +7,11 @@ Il te faut un téléphone ou une tablette sous **Android 7 ou plus récent**. Su
 3. Si Android bloque l'installation, touche **Paramètres**, autorise ton navigateur, puis reviens en arrière.
 4. Touche **Installer**, puis **Ouvrir**.
 
-Android affiche cet avertissement pour toute application qui ne vient pas du Play Store. Ne télécharge Maki que depuis ce dépôt ou depuis [le site](https://maki.tobias-ferrand.fr).
+Android affiche cet avertissement pour toute application qui ne vient pas du Play Store. Ne télécharge Maki que depuis ce dépôt ou depuis [le site](https://makiapp.fr).
 
 ## Sans rien télécharger
 
-Ouvre [Maki sur le web](https://maki.tobias-ferrand.fr/app) et ajoute-la à ton écran d'accueil :
+Ouvre [Maki sur le web](https://makiapp.fr/app) et ajoute-la à ton écran d'accueil :
 
 - **iPhone et iPad** : dans Safari, touche Partager, puis **Sur l'écran d'accueil**.
 - **Android et ordinateur, avec Chrome ou Edge** : onglet **Profil**, puis **Installer**.
@@ -22,7 +22,7 @@ Elle montre ton étagère même sans réseau. Connecte-toi pour garder ta collec
 ## « Application non installée »
 
 - **Ton téléphone est ancien** : essaie `Maki-32-bits.apk`, dans la [dernière version](https://github.com/tferrand71/maki/releases/latest).
-- **Une très vieille bêta est déjà installée** : exporte ta collection si ta version le permet, désinstalle-la, puis recommence. Désinstaller efface la collection du téléphone.
+- **La toute première version d'essai (0.0.1) est déjà installée** : exporte ta collection si ta version le permet, désinstalle-la, puis recommence. Désinstaller efface la collection du téléphone.
 
 ## Mettre à jour
 
